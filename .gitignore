@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Data
+hwe-bench-main/
+ibex-master/
+ibex-master.zip
+*.jsonl
+*.xlsx
+*.zip
+~$*
+
+# Temp files
+*.diff
+*.sh
+_wsl_run.sh
+_pr*_tb.sh
+_pr*_patch.diff
+/tmp/
+
+# IDE
+.vscode/
+*.code-workspace
+
+# Tokens
+tokens.txt
+
+# Docs (keep local)
+汇报总结/
+bench/
